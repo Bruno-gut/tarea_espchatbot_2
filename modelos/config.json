@@ -1,0 +1,5 @@
+{
+  "modelo": "SVM (LinearSVC)",
+  "umbral_confianza": 0.4,
+  "clase_rechazo": "fuera_de_dominio"
+}
